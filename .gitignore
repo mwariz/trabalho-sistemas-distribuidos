@@ -1,0 +1,5 @@
+bin/
+*.o
+*.sock
+__pycache__/
+*.pyc
